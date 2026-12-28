@@ -2,7 +2,7 @@
 # ==========================================
 # STAGE 1: PHP / LARAVEL DEPENDENCIES
 # ==========================================
-FROM php:8.3-fpm-bookworm AS php-build
+FROM php:8.4-fpm-bookworm AS php-build
 
 RUN apt-get update && apt-get install -y --no-install-recommends \
     git \

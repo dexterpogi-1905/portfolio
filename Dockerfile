@@ -4,10 +4,11 @@
 # ==========================================
 FROM php:8.3-fpm-bookworm AS php-build
 
-RUN apt-get update && apt-get install -y \
+RUN apt-get update && apt-get install -y --no-install-recommends \
     git \
     unzip \
     curl \
+    pkg-config \
     libcurl4-openssl-dev \
     libicu-dev \
     libxml2-dev \
@@ -19,7 +20,7 @@ RUN apt-get update && apt-get install -y \
         --with-freetype \
         --with-jpeg \
     && docker-php-ext-install -j$(nproc) \
-        pdo_mysql \
+        pdo_sqlite \
         mbstring \
         exif \
         pcntl \
@@ -74,7 +75,7 @@ RUN npm run build
 FROM php-build AS production
 
 # Install Nginx, Supervisor and envsubst
-RUN apt-get update && apt-get install -y \
+RUN apt-get update && apt-get install -y --no-install-recommends \
     nginx \
     supervisor \
     gettext-base \
@@ -108,7 +109,8 @@ RUN chmod +x /usr/local/bin/docker-entrypoint \
         /var/www/html/bootstrap/cache \
     && chown -R www-data:www-data \
         /var/www/html/storage \
-        /var/www/html/bootstrap/cache
+        /var/www/html/bootstrap/cache \
+        /var/www/html/database
 
 ENV APP_ENV=production
 ENV APP_DEBUG=false

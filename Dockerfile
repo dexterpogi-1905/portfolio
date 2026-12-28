@@ -20,7 +20,6 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
         --with-freetype \
         --with-jpeg \
     && docker-php-ext-install -j$(nproc) \
-        pdo_sqlite \
         mbstring \
         exif \
         pcntl \
@@ -109,8 +108,7 @@ RUN chmod +x /usr/local/bin/docker-entrypoint \
         /var/www/html/bootstrap/cache \
     && chown -R www-data:www-data \
         /var/www/html/storage \
-        /var/www/html/bootstrap/cache \
-        /var/www/html/database
+        /var/www/html/bootstrap/cache
 
 ENV APP_ENV=production
 ENV APP_DEBUG=false

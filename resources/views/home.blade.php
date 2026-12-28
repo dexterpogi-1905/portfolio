@@ -1,0 +1,11 @@
+<x-layout>
+    @include('partials.hero')
+    @include('partials.about')
+    @include('partials.skills')
+    @include('partials.featured-projects')
+    @include('partials.websites')
+    @include('partials.enterprise')
+    @include('partials.architecture')
+    @include('partials.experience')
+    @include('partials.contact')
+</x-layout>

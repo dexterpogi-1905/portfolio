@@ -8,13 +8,13 @@ return [
         'subtitle' => 'AI Engineer',
         'location' => 'Quezon City, Philippines',
         'email' => 'surillodexter1998@gmail.com',
-        'phone' => '09975616277',
+        'phone' => '0997-561-6277',
         'linkedin' => 'https://linkedin.com/in/dexter-edison-surillo',
         'portrait' => '/assets/images/profile/dexter-portrait.png',
         'summary' => 'Full Stack Web Developer with experience building and maintaining websites, web applications, centralized multi-site platforms, APIs, and SaaS-based systems. Experienced in Laravel and PHP, with previous experience using CodeIgniter. Skilled in developing responsive interfaces, integrating third-party APIs, and supporting systems from development through maintenance.',
-        'hero_intro' => 'I build backend systems, SaaS platforms, and the APIs that connect them — mostly in Laravel, increasingly with AI wired in to do the busywork.',
+        'hero_intro' => 'I build backend systems, SaaS platforms, and APIs using Laravel. I also work with AI integrations to automate tasks and improve workflows.',
         'about' => [
-            "I've spent the last several years building production systems end to end — Laravel backends for financial institutions, a SaaS engagement platform for the gaming industry, and the centralized admin tooling behind five live websites. Lately that's included wiring Google Vertex AI into real workflows for analytics and content generation. I like the unglamorous part of the job too: keeping things running long after launch.",
+            "I've spent the past several years building and maintaining production systems across different industries. My experience includes developing Laravel applications for financial institutions, a SaaS engagement platform for the gaming industry, and centralized admin tools supporting five live websites. I've also worked with Google Vertex AI, integrating AI capabilities into analytics and content generation workflows. I enjoy working across the full development lifecycle, from building new features to deployment and ongoing maintenance. My focus is on creating reliable, practical, and scalable solutions that continue to deliver value long after launch.",
         ],
     ],
 
@@ -129,7 +129,7 @@ return [
             'tech' => ['Laravel', 'PHP', 'MySQL', 'REST APIs'],
             'media' => [],
             'confidential' => true,
-            'confidential_note' => 'Internal API with no public interface — shown here as an architecture contribution rather than a screenshot.',
+            'confidential_note' => "A Public Ingestion API designed to receive, process, and securely store interaction data from clients' websites, applications and games. For security purposes, the public API base URL cannot be disclosed.",
         ],
         [
             'slug' => 'admin-tool',
